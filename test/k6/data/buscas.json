@@ -1,0 +1,14 @@
+[
+  { "termo": "notebook", "categoria": "Computers", "minPrice": 100, "maxPrice": 5000 },
+  { "termo": "smartphone", "categoria": "Smartphones", "minPrice": 50, "maxPrice": 3000 },
+  { "termo": "headphone", "categoria": "Audio", "minPrice": 50, "maxPrice": 6000 },
+  { "termo": "keyboard", "categoria": "Gaming", "minPrice": 50, "maxPrice": 4000 },
+  { "termo": "monitor", "categoria": "Electronics", "minPrice": 100, "maxPrice": 5500 },
+  { "termo": "livro", "categoria": "Books", "minPrice": 40, "maxPrice": 2000 },
+  { "termo": "cadeira", "categoria": "Home", "minPrice": 100, "maxPrice": 5600 },
+  { "termo": "camera", "categoria": "Electronics", "minPrice": 200, "maxPrice": 5600 },
+  { "termo": "tv", "categoria": "Electronics", "minPrice": 500, "maxPrice": 5600 },
+  { "termo": "shoes", "categoria": "Sports", "minPrice": 49, "maxPrice": 3000 },
+  { "termo": "pro", "categoria": "Kitchen", "minPrice": 49, "maxPrice": 5600 },
+  { "termo": "wireless", "categoria": "Fashion", "minPrice": 49, "maxPrice": 5600 }
+]

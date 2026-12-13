@@ -1,0 +1,14 @@
+### SOB CARGA (~60-70 req/s gerados pelo k6)
+$ curl -s -w "\nHTTP %{http_code} | tempo total: %{time_total}s\n" "http://localhost:3000/search/products?q=notebook&limit=10" -o /dev/null
+HTTP 200 | tempo total: 2.001285s
+$ curl -s -w ... "http://localhost:3000/products?category=Computers&minPrice=100&maxPrice=5000&page=1&limit=10"
+HTTP 200 | tempo total: 0.200737s
+$ curl -s -X POST http://localhost:3000/orders -H "Authorization: Bearer <TOKEN>"
+{"error":"Falha temporária ao processar a solicitação"}
+HTTP 503 | tempo total: 0.051868s
+$ curl -s http://localhost:3000/orders -H "Authorization: Bearer <TOKEN>"  (5 tentativas)
+HTTP 200 {"items":[{"id":18,"userId":6,"items":[{"productId":10,"name":"Running Shoes 1",
+HTTP 200 {"items":[{"id":18,"userId":6,"items":[{"productId":10,"name":"Running Shoes 1",
+HTTP 200 {"items":[{"id":18,"userId":6,"items":[{"productId":10,"name":"Running Shoes 1",
+HTTP 200 {"items":[{"id":18,"userId":6,"items":[{"productId":10,"name":"Running Shoes 1",
+HTTP 503 {"error":"Falha temporária ao processar a solicitação"}

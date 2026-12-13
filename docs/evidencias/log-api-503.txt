@@ -1,0 +1,4 @@
+[2026-12-13T04:14:50.796Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/src/api/src/utils/performance.js:10:52)
+    at async /home/claude/src/api/src/app.js:52:50
+[2026-12-13T04:14:52.240Z] Error: Falha temporária ao processar a solicitação

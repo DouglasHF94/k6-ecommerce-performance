@@ -1,0 +1,14 @@
+### SEM CARGA (API ociosa)
+$ curl -s -w "\nHTTP %{http_code} | tempo total: %{time_total}s\n" "http://localhost:3000/search/products?q=notebook&limit=10" -o /dev/null
+HTTP 200 | tempo total: 0.052552s
+$ curl -s -w ... "http://localhost:3000/products?category=Computers&minPrice=100&maxPrice=5000&page=1&limit=10"
+HTTP 200 | tempo total: 0.051719s
+$ curl -s -X POST http://localhost:3000/orders -H "Authorization: Bearer <TOKEN>"
+{"id":18,"userId":6,"items":[{"productId":10,"name":"Running Shoes 1","quantity":1,"unitPrice":386.77}],"total":386.77,"status":"PENDING","createdAt":"2026-12-13T04:18:16.389Z"}
+HTTP 201 | tempo total: 0.051760s
+$ curl -s http://localhost:3000/orders -H "Authorization: Bearer <TOKEN>"  (5 tentativas)
+HTTP 200 {"items":[{"id":18,"userId":6,"items":[{"productId":10,"name":"Running Shoes 1",
+HTTP 200 {"items":[{"id":18,"userId":6,"items":[{"productId":10,"name":"Running Shoes 1",
+HTTP 200 {"items":[{"id":18,"userId":6,"items":[{"productId":10,"name":"Running Shoes 1",
+HTTP 200 {"items":[{"id":18,"userId":6,"items":[{"productId":10,"name":"Running Shoes 1",
+HTTP 200 {"items":[{"id":18,"userId":6,"items":[{"productId":10,"name":"Running Shoes 1",
